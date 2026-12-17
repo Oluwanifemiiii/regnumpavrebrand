@@ -25,9 +25,9 @@ create table if not exists public.room_types (
 -- Seed / keep in sync with src/data/rooms.js. Adjust the stock numbers to the
 -- real count of physical units for each room type.
 insert into public.room_types (slug, name, stock) values
-  ('single-room',   'Single Room',    8),
-  ('standard-room', 'Standard Room', 10),
-  ('deluxe-room',   'Deluxe Room',    6),
+  ('single-room',   'Single Room',    9),
+  ('standard-room', 'Standard Room',  2),
+  ('deluxe-room',   'Deluxe Room',    5),
   ('twin-bed-room', 'Twin Bed Room',  4)
 on conflict (slug) do update
   set name = excluded.name, stock = excluded.stock;

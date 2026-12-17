@@ -14,7 +14,7 @@ export const rooms = [
     blurb: 'A tidy, comfortable room for one — everything you need for a restful stay.',
     longDescription:
       'A compact, well-kept room built for a solo traveller. A comfortable bed, quiet air conditioning, and a clean ensuite — simple, affordable, and easy to settle into after a long day.',
-    price: 50000,
+    price: 35000,
     tone: '#ddd8ce',
     specs: {
       Size: '18 sqm',
@@ -42,7 +42,7 @@ export const rooms = [
     blurb: 'A clean, quiet retreat with everything you need and nothing you don’t.',
     longDescription:
       'A calm, well-proportioned room with a double bed, a work desk, and the essentials done properly. Ideal for a solo traveller or a couple who value quiet over clutter.',
-    price: 60000,
+    price: 45000,
     tone: '#d5cfc5',
     specs: {
       Size: '24 sqm',
@@ -72,7 +72,7 @@ export const rooms = [
     blurb: 'More space, a sitting area, and a view worth waking up for.',
     longDescription:
       'More space to settle in, a comfortable sitting area by the window, and the kind of quiet that makes you forget you’re in Lagos. The Deluxe pairs a generous bed with a proper desk and morning light that makes the room feel twice its size.',
-    price: 70000,
+    price: 55000,
     tone: '#e0dbd3',
     specs: {
       Size: '32 sqm',
@@ -104,7 +104,7 @@ export const rooms = [
     blurb: 'Two full beds and room to spread out — made for friends, family, or colleagues.',
     longDescription:
       'Our most spacious room, with two full beds and plenty of room between them. Perfect for friends, colleagues travelling together, or a family — the same comfort and finish as the Deluxe, with twice the sleeping space.',
-    price: 90000,
+    price: 65000,
     tone: '#d8d3c9',
     specs: {
       Size: '38 sqm',
